@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1,
+    "question": "Le choix suprême du petit-déjeuner",
+    "optionA": "Pain au chocolat / Chocolatine",
+    "optionB": "Croissant pur beurre",
+    "pctA": 58,
+    "punchlineA": "Le débat national est tranché : le chocolat triomphe toujours.",
+    "punchlineB": "Le classicisme croustillant a ses fidèles, mais s'incline face au cacao.",
+    "badge": "Mauvaise foi assumée"
+  },
+  {
+    "id": 2,
+    "question": "Température de douche idéale",
+    "optionA": "Bouillante au point de ressembler à un homard",
+    "optionB": "Tiède / Fraîche pour les vrais durs",
+    "pctA": 72,
+    "punchlineA": "L'eau est si chaude qu'on se croirait dans un jacuzzi volcanique.",
+    "punchlineB": "Adepte du réveil musculaire glacial, respect pour votre résistance.",
+    "badge": "Pragmatique"
+  },
+  {
+    "id": 3,
+    "question": "Le grand dilemme du dimanche soir",
+    "optionA": "Commander un gros cheat meal bien gras",
+    "optionB": "Cuisiner une salade healthy pour se donner bonne conscience",
+    "pctA": 81,
+    "punchlineA": "La pizza et les burgers sont les meilleurs antidépresseurs du dimanche.",
+    "punchlineB": "La vertu a un prix : la tristesse d'une feuille de laitue.",
+    "badge": "Zéro filtre"
+  },
+  {
+    "id": 4,
+    "question": "Votre rapport au réveil le matin",
+    "optionA": "Mettre 5 alarmes espacées de 5 minutes",
+    "optionB": "Se lever direct à la première sonnerie",
+    "pctA": 65,
+    "punchlineA": "Le snooze est un art de la négociation avec soi-même.",
+    "punchlineB": "Un robot ou un surhomme ? Personne ne sait vraiment.",
+    "badge": "Mauvaise foi assumée"
+  },
+  {
+    "id": 5,
+    "question": "Série TV : le binge-watching",
+    "optionA": "Regarder toute la saison en un week-end",
+    "optionB": "Un épisode par semaine en savourant",
+    "pctA": 76,
+    "punchlineA": "Pourquoi dormir quand on peut vivre 10 vies en 48 heures ?",
+    "punchlineB": "La patience incarnée... ou juste une flemme monumentale de finir.",
+    "badge": "Pragmatique"
+  },
+  {
+    "id": 6,
+    "question": "Le meilleur moyen de transport en ville",
+    "optionA": "Le vélo / trottinette (vent dans le visage)",
+    "optionB": "Les transports en commun (mode lecture/musique)",
+    "pctA": 53,
+    "punchlineA": "Le bitume est votre royaume, attention aux rétroviseurs.",
+    "punchlineB": "Le métro, ce théâtre vivant aux odeurs surprenantes.",
+    "badge": "Zéro filtre"
+  },
+  {
+    "id": 7,
+    "question": "Votre niveau d'organisation numérique",
+    "optionA": "Bureau jonché de 400 fichiers en vrac",
+    "optionB": "Dossiers ultra-classés par couleur et date",
+    "pctA": 61,
+    "punchlineA": "Le chaos créatif, c'est l'essence des grands génies.",
+    "punchlineB": "Marie Kondo serait tellement fière de votre écran.",
+    "badge": "Mauvaise foi assumée"
+  },
+  {
+    "id": 8,
+    "question": "La gestion des e-mails professionnels",
+    "optionA": "Boîte de réception à 12 000 non lus",
+    "optionB": "Zéro inbox atteint chaque soir",
+    "pctA": 68,
+    "punchlineA": "Ce qui n'est pas lu n'existe pas, c'est la règle d'or.",
+    "punchlineB": "Une sérénité mentale frôlant la zénitude absolue.",
+    "badge": "Pragmatique"
+  },
+  {
+    "id": 9,
+    "question": "Le destin d'une chaussette seule après la machine",
+    "optionA": "Elle rejoint une dimension parallèle mystérieuse",
+    "optionB": "On la garde en espérant retrouver sa jumelle pendant 3 ans",
+    "pctA": 89,
+    "punchlineA": "Le mystère du tambour mangeur de chaussettes reste entier.",
+    "punchlineB": "L'espoir fait vivre, mais le placard déborde de célibataires.",
+    "badge": "Zéro filtre"
+  },
+  {
+    "id": 10,
+    "question": "En cuisine, la recette parfaite",
+    "optionA": "Suivre la recette à la lettre près",
+    "optionB": "Improviser avec ce qu'il reste dans le frigo",
+    "pctA": 44,
+    "punchlineA": "La précision suisse appliquée aux pâtes carbo.",
+    "punchlineB": "Chef Top Chef ou incendie de cuisine ? Le suspense est total.",
+    "badge": "Mauvaise foi assumée"
+  },
+  {
+    "id": 11,
+    "question": "Votre rapport aux plantes vertes",
+    "optionA": "Elles meurent toutes mystérieusement en 2 semaines",
+    "optionB": "Jungle urbaine luxuriante et épanouie",
+    "pctA": 57,
+    "punchlineA": "Le cimetière de cactus vous remercie pour votre passage.",
+    "punchlineB": "Vous parlez à vos monstera tous les matins, avouez-le.",
+    "badge": "Pragmatique"
+  },
+  {
+    "id": 12,
+    "question": "Le stockage des onglets sur votre navigateur",
+    "optionA": "Plus de 90 onglets ouverts avec des points de suspension",
+    "optionB": "Maximum 3 onglets ouverts, tout est fermé direct",
+    "pctA": 74,
+    "punchlineA": "Votre ordinateur pleure discrètement sous le poids de la RAM.",
+    "punchlineB": "Un esprit minimaliste et redoutable d'efficacité.",
+    "badge": "Zéro filtre"
+  },
+  {
+    "id": 13,
+    "question": "Le choix d'un film un vendredi soir",
+    "optionA": "Passer 45 minutes à scroller sans rien lancer",
+    "optionB": "Remettre pour la 12ème fois un film qu'on connaît par cœur",
+    "pctA": 63,
+    "punchlineA": "Le catalogue Netflix est un piège temporel sans fin.",
+    "punchlineB": "Le confort douillet du déjà-vu l'emporte toujours.",
+    "badge": "Mauvaise foi assumée"
+  },
+  {
+    "id": 14,
+    "question": "Votre technique de rangement des courses",
+    "optionA": "Tetris olympique dans le sac cabas",
+    "optionB": "Rangement par catégorie de produits avec les œufs en haut",
+    "pctA": 69,
+    "punchlineA": "Si ça rentre en force, c'est que c'est bien rangé.",
+    "punchlineB": "La sécurité des œufs avant tout, un vrai chef d'orchestre.",
+    "badge": "Pragmatique"
+  },
+  {
+    "id": 15,
+    "question": "Le morceau de musique ultime en secret",
+    "optionA": "Le tube dance des années 90 assumé à fond",
+    "optionB": "La playlist acoustique ultra mélancolique",
+    "pctA": 71,
+    "punchlineA": "Impossible de résister quand les premières notes retentissent.",
+    "punchlineB": "La poésie et la pluie dans les oreilles, mode introspection.",
+    "badge": "Zéro filtre"
+  },
+  {
+    "id": 16,
+    "question": "Le café du matin",
+    "optionA": "Le carburant vital indispensable pour dire bonjour",
+    "optionB": "Le thé ou juste un verre d'eau fraîche",
+    "pctA": 82,
+    "punchlineA": "Sans caféine, l'humain reste un zombie inoffensif.",
+    "punchlineB": "La zénitude incarnée dès le saut du lit.",
+    "badge": "Mauvaise foi assumée"
+  },
+  {
+    "id": 17,
+    "question": "Votre relation avec votre smartphone",
+    "optionA": "L'écran de verrouillage s'allume toutes les 3 minutes",
+    "optionB": "Mode silencieux perpétuel sans aucune notification",
+    "pctA": 59,
+    "punchlineA": "Connecté au monde en permanence, même aux WC.",
+    "punchlineB": "Insaisissable et introuvable, le secret du bonheur.",
+    "badge": "Pragmatique"
+  },
+  {
+    "id": 18,
+    "question": "La corvée de pliage du linge propre",
+    "optionA": "Le linge reste en boule dans le panier pendant des jours",
+    "optionB": "Plié et rangé direct dans l'armoire",
+    "pctA": 78,
+    "punchlineA": "Le panier à linge est devenu une armoire alternative.",
+    "punchlineB": "Le respect absolu des traditions ménagères.",
+    "badge": "Zéro filtre"
+  },
+  {
+    "id": 19,
+    "question": "Le choix d'une tenue le matin",
+    "optionA": "Le sweat à capuche fétiche et confortable",
+    "optionB": "La tenue stylée et parfaitement assortie",
+    "pctA": 66,
+    "punchlineA": "Le confort l'emporte toujours sur le regard des autres.",
+    "punchlineB": "Prêt pour un shooting photo impromptu à tout moment.",
+    "badge": "Mauvaise foi assumée"
+  },
+  {
+    "id": 20,
+    "question": "Votre réaction face à un meuble IKEA à monter",
+    "optionA": "Monter le meuble sans notice, au talent",
+    "optionB": "Lire la notice 3 fois et compter chaque vis avant de commencer",
+    "pctA": 55,
+    "punchlineA": "Il restera toujours 3 vis et une cheville à la fin, c'est normal.",
+    "punchlineB": "La méthode et la rigueur scandinaves respectées à la lettre.",
+    "badge": "Pragmatique"
+  }
+]

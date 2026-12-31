@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clashh - Le jeu des duels A vs B</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Écran d'accueil -->
+        <div id="home-screen" class="screen">
+            <h1>Clashh</h1>
+            <p class="subtitle">Le jeu de duels impitoyables du quotidien. Tranchez entre deux options impossibles et comparez vos choix !</p>
+            <button id="start-btn" class="btn-primary">Lancer une série (5 duels)</button>
+        </div>
+
+        <!-- Écran de jeu -->
+        <div id="game-screen" class="screen hidden">
+            <div class="progress-container">
+                <div class="progress-header">
+                    <span id="progress-text">Duel 1 / 5</span>
+                    <span id="score-category">Clashh / Quotidien</span>
+                </div>
+                <div class="progress-bar-bg">
+                    <div id="progress-fill" class="progress-bar-fill"></div>
+                </div>
+            </div>
+
+            <div id="question-box" class="question-box">
+                Chargement de la question...
+            </div>
+
+            <div class="options-container">
+                <button id="btn-a" class="duel-btn">
+                    <span class="btn-label">Option A</span>
+                    <span class="btn-text" id="text-a">-</span>
+                    <div class="reveal-stats">
+                        <div class="stat-row">
+                            <span id="label-a-stat">Majoritaire</span>
+                            <span id="pct-a-val">0%</span>
+                        </div>
+                        <div class="stat-bar-bg">
+                            <div id="bar-a" class="stat-bar-fill"></div>
+                        </div>
+                    </div>
+                </button>
+
+                <button id="btn-b" class="duel-btn">
+                    <span class="btn-label">Option B</span>
+                    <span class="btn-text" id="text-b">-</span>
+                    <div class="reveal-stats">
+                        <div class="stat-row">
+                            <span id="label-b-stat">Minoritaire</span>
+                            <span id="pct-b-val">0%</span>
+                        </div>
+                        <div class="stat-bar-bg">
+                            <div id="bar-b" class="stat-bar-fill"></div>
+                        </div>
+                    </div>
+                </button>
+            </div>
+
+            <!-- Feedback après choix (Punchline uniquement, sans badge par question) -->
+            <div id="feedback-container" class="feedback-box hidden">
+                <p id="feedback-punchline" class="punchline-text">Punchline...</p>
+            </div>
+
+            <button id="next-btn" class="btn-primary hidden">Suivant</button>
+        </div>
+
+        <!-- Écran de fin -->
+        <div id="end-screen" class="screen hidden">
+            <h1>Série terminée !</h1>
+            <div id="global-profile-card" class="global-profile-card">
+                <!-- Rempli dynamiquement -->
+            </div>
+            
+            <div id="ghost-recap-box" class="ghost-recap-box">
+                <!-- Rempli dynamiquement (score ghost & divergences) -->
+            </div>
+
+            <div id="recap-list" class="recap-list">
+                <!-- Rempli dynamiquement -->
+            </div>
+
+            <div class="end-buttons">
+                <button id="copy-btn" class="btn-secondary">📋 Copier mon résumé</button>
+                <button id="replay-btn" class="btn-primary">🔄 Rejouer une série</button>
+            </div>
+        </div>
+
+        <!-- Toast notification -->
+        <div id="toast" class="toast">Résumé copié dans le presse-papier !</div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
+
+
